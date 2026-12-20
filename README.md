@@ -2,44 +2,93 @@
 
 ## Sobre o projeto
 
-Projeto pessoal desenvolvido para aplicar conhecimentos de programação e automação de tarefas utilizando Python e Selenium.
+Projeto pessoal desenvolvido para aplicar conhecimentos de programação, automação de processos e desenvolvimento de interfaces gráficas.
 
-A aplicação possui uma interface gráfica que permite controlar a execução de uma automação de navegação web.
+A aplicação utiliza Python e Selenium para automatizar a navegação web, manipular elementos HTML, controlar a reprodução de vídeos e realizar a transição automática entre páginas em um ambiente próprio de demonstração.
 
 ## Tecnologias utilizadas
 
 - Python
 - Selenium WebDriver
+- Tkinter
 - Threading
-- PyInstaller
+- Pathlib
+- HTML5
+- CSS3
+- JavaScript
 - Visual Studio Code
+- Git e GitHub
 
 ## Funcionalidades
 
-- Abertura automatizada do navegador.
-- Identificação de elementos HTML.
-- Interação com elementos de páginas web.
-- Manipulação de iframes.
-- Controle de início e interrupção da automação.
-- Interface gráfica.
-- Geração de executável para Windows.
+- Interface gráfica para controle da automação.
+- Abertura automática do navegador Google Chrome.
+- Localização e manipulação de elementos HTML.
+- Navegação dentro de iframes.
+- Reprodução automática de vídeos.
+- Monitoramento do tempo de reprodução.
+- Transição automática entre vídeos.
+- Interrupção manual da automação.
+- Identificação dinâmica do caminho dos arquivos.
+- Página de demonstração personalizada com CSS.
+
+## Estrutura do projeto
+
+| Arquivo | Descrição |
+|---|---|
+| main.py | Lógica da automação |
+| interface.py | Interface gráfica |
+| demo.html | Página principal de demonstração |
+| video.html | Primeiro vídeo |
+| video2.html | Segundo vídeo |
+| style.css | Estilização das páginas |
+| requirements.txt | Dependências do projeto |
+| .gitignore | Arquivos ignorados pelo Git |
+
+## Como executar
+
+### Pré-requisitos
+
+- Python instalado.
+- Google Chrome instalado.
+- Conexão com a internet.
+
+### Instalação das dependências
+
+```bash
+pip install -r requirements.txt
+```
+
+### Executar a aplicação
+
+```bash
+python interface.py
+```
+
+1. Clique no botão Iniciar.
+2. Aguarde a abertura do navegador.
+3. Clique em Iniciar Reprodução.
+4. Acompanhe a execução da automação.
+5. Utilize o botão Parar para interromper o processo.
 
 ## Conhecimentos desenvolvidos
 
 - Lógica de programação.
-- Automação de processos.
-- Manipulação de elementos DOM.
+- Automação web.
+- Manipulação de elementos HTML.
+- Programação com threads.
 - Tratamento de exceções.
-- Threads e eventos.
-- Depuração de código.
-- Distribuição de aplicações desktop.
+- Desenvolvimento de interfaces gráficas.
+- Integração entre Python, HTML, CSS e JavaScript.
+- Gerenciamento de dependências.
+- Documentação de projetos.
 
 ## Objetivo
 
-Demonstrar a aplicação prática de conhecimentos em Python e automação web em ambientes autorizados.
+Este projeto foi desenvolvido para fins educacionais e para compor meu portfólio profissional, demonstrando meus conhecimentos práticos em programação e automação de processos.
 
 ## Autora
 
-Camila de Oliveira dos Santos
+**Camila Oliveira**
 
-Estudante de Análise e Desenvolvimento de Sistemas - UniFil.
+Estudante de Análise e Desenvolvimento de Sistemas, em transição de carreira para a área de tecnologia.
