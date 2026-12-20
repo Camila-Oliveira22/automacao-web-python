@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Automação Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1> Automação Web com Python</h1>
+
+<h2>Página de teste para automação com Selenium</h2>
+
+<h2>Teste de Interface</h2>
+
+<button id="botao" onclick="executar()">
+    Executar Tarefa
+</button>
+
+<iframe src="video.html" id="quadro"></iframe>
+
+<p id="status">Aguardando execução...</p>
+
+<button id="proximo" onclick="proximoVideo()">
+    Próximo Video
+</button>
+
+<script>
+    function executar(){
+        document.getElementById("status").textContent = 
+            "Tarefa executada com sucesso";
+
+    }
+
+    function proximoVideo(){
+        let quadro = document.getElementById("quadro");
+
+        quadro.src = "video2.html";
+    }
+
+</script>
+
+</body>
+</html>

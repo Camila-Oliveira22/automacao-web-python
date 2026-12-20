@@ -1,0 +1,19 @@
+<link rel="stylesheet" href="style.css">
+
+<video id="meu_video" src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" width="280" height="130" controls>
+</video>
+
+<button id="play" onclick="reproduzir()">
+    Reproduzir Video
+</button>
+
+<script>
+    function reproduzir(){
+        let video = document.getElementById("meu_video");
+
+        video.play();
+
+
+    }
+
+</script>
